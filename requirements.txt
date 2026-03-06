@@ -1,0 +1,12 @@
+streamlit
+mediapipe
+opencv-python
+plotly
+Pillow
+numpy
+pyttsx3
+SpeechRecognition
+scikit-learn
+google-generativeai
+pyaudio
+dotenv
